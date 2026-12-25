@@ -35,7 +35,7 @@
     "@fortawesome/react-fontawesome": "^3.5.0",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",
-    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-react": "^6.4.0",
     "concurrently": "^10.1.0",
     "cross-env": "^10.1.0",
     "jsdom": "^31.3.0",
